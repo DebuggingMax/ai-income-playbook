@@ -230,6 +230,36 @@ Teach what you know.
 
 </td>
 </tr>
+<tr>
+<td>
+
+#### [Langflow](https://github.com/langflow-ai/langflow) ⭐ 145k
+**Visual AI workflow builder**
+
+💰 **Money Moves:**
+- No-code AI solutions for non-tech clients
+- "Langflow setup + training" packages
+- Sell pre-built workflow templates
+- White-label as your own platform
+
+📈 **Success:** Agencies charging $5-15k for custom implementations
+
+</td>
+<td>
+
+#### [gemini-cli](https://github.com/google-gemini/gemini-cli) ⭐ 96k
+**Google's Gemini in your terminal**
+
+💰 **Money Moves:**
+- FREE API = high-margin automation services
+- Developer productivity tool packages
+- YouTube tutorials (huge search demand)
+- Script development for businesses
+
+📈 **Success:** Zero API cost makes this perfect for volume work
+
+</td>
+</tr>
 </table>
 
 ### 🔊 Audio & Voice

@@ -32,8 +32,10 @@
 | Tool | Stars | Money Move |
 |------|-------|------------|
 | [Ollama](https://github.com/ollama/ollama) | 153k | Private LLM hosting, enterprise |
-| [LangChain](https://github.com/langchain-ai/langchain) | 116k | Agent development, consulting |
-| [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 178.8k | Automation agency |
+| [LangChain](https://github.com/langchain-ai/langchain) | 128k | Agent development, consulting |
+| [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 182k | Automation agency |
+| [Langflow](https://github.com/langflow-ai/langflow) | 145k | Visual AI builder, no-code agency |
+| [gemini-cli](https://github.com/google-gemini/gemini-cli) | 96k | Free automation, scripting services |
 | [CrewAI](https://github.com/crewAIInc/crewAI) | 38.7k | Multi-agent solutions |
 | [MetaGPT](https://github.com/FoundationAgents/MetaGPT) | 58.8k | Software development automation |
 | [OpenHands](https://github.com/All-Hands-AI/OpenHands) | 63.9k | AI-powered development |
@@ -79,7 +81,9 @@
 
 | Tool | Stars | Money Move |
 |------|-------|------------|
-| [Supabase](https://github.com/supabase/supabase) | 89.4k | Backend-as-a-service |
+| [Supabase](https://github.com/supabase/supabase) | 98k | Backend-as-a-service |
+| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 82k | MCP consulting, integrations |
+| [prompts.chat](https://github.com/f/prompts.chat) | 149k | Prompt marketplace, templates |
 | [Meilisearch](https://github.com/meilisearch/meilisearch) | 53.4k | Search hosting |
 | [MindsDB](https://github.com/mindsdb/mindsdb) | 36.2k | ML in database |
 | [DBeaver](https://github.com/dbeaver/dbeaver) | 45.6k | DB tools, training |
@@ -96,7 +100,8 @@
 
 | Tool | Stars | Money Move |
 |------|-------|------------|
-| [Open WebUI](https://github.com/open-webui/open-webui) | 111.4k | White-label chat |
+| [Open WebUI](https://github.com/open-webui/open-webui) | 125k | White-label chat |
+| [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | 87k | Cross-platform AI app, white-label |
 | [Lobe Chat](https://github.com/lobehub/lobe-chat) | 66.1k | Chat SaaS |
 | [Jan](https://github.com/menloresearch/jan) | 38.1k | Local AI apps |
 | [Anything LLM](https://github.com/Mintplex-Labs/anything-llm) | 49.6k | RAG apps, subscriptions |
@@ -106,13 +111,80 @@
 
 ## 📈 Trending This Week
 
-*Updated weekly*
+*Updated: July 2025*
 
-| Tool | Trend | Why It's Hot |
+| Tool | Stars | Why It's Hot |
 |------|-------|--------------|
-| TrendRadar | 🔥 | Real-time trend monitoring |
-| gemini-cli | 🔥 | Google's official CLI |
-| OpenManus | 🔥 | Multi-agent framework |
+| [Langflow](https://github.com/langflow-ai/langflow) | 145k 🔥 | Visual AI workflow builder exploding - Flowise competitor on steroids |
+| [gemini-cli](https://github.com/google-gemini/gemini-cli) | 96k 🔥 | Google's FREE Gemini in terminal - massive adoption |
+| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 82k 🔥 | MCP protocol is THE hot standard - everyone integrating |
+| [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | 87k 🚀 | Cross-platform AI chat - perfect white-label base |
+| [prompts.chat](https://github.com/f/prompts.chat) | 149k 🚀 | Prompt community rebranded - self-hostable for orgs |
+
+### 💰 New Tool Spotlights
+
+#### [Langflow](https://github.com/langflow-ai/langflow) ⭐ 145k
+**Visual AI workflow builder with agent support**
+
+💰 **Money Moves:**
+- Build AI automations visually for non-tech clients ($2-10k/project)
+- Offer "Langflow setup + training" packages for agencies
+- Create and sell pre-built workflow templates on Gumroad
+- White-label as your own no-code AI platform
+
+📈 **Success:** Agencies charging $5-15k for custom Langflow implementations
+
+---
+
+#### [gemini-cli](https://github.com/google-gemini/gemini-cli) ⭐ 96k
+**Google's official Gemini AI in your terminal**
+
+💰 **Money Moves:**
+- Build automation scripts using FREE Gemini API
+- Offer "AI-powered CLI tools" development services
+- Create YouTube tutorials (huge search demand)
+- Bundle into developer productivity packages
+
+📈 **Success:** Free tier makes this perfect for low-margin, high-volume automation
+
+---
+
+#### [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) ⭐ 82k
+**The definitive MCP (Model Context Protocol) server collection**
+
+💰 **Money Moves:**
+- MCP integration consulting (it's the hot new protocol)
+- Build custom MCP servers for enterprise clients
+- Training workshops: "Master MCP for AI Agents"
+- Create MCP server templates for specific industries
+
+📈 **Success:** MCP consultants charging $200-400/hr as demand outpaces supply
+
+---
+
+#### [NextChat](https://github.com/ChatGPTNextWeb/NextChat) ⭐ 87k
+**Cross-platform AI chat (Web, iOS, Android, Desktop)**
+
+💰 **Money Moves:**
+- Deploy white-labeled AI chat apps for businesses
+- Offer managed NextChat hosting with custom branding
+- Build vertical-specific chat interfaces (legal, medical, etc.)
+- Create and sell themes/customizations
+
+📈 **Success:** Perfect base for "AI chatbot for [industry]" productized services
+
+---
+
+#### [prompts.chat](https://github.com/f/prompts.chat) ⭐ 149k
+**Community-driven prompt library (f.k.a. Awesome ChatGPT Prompts)**
+
+💰 **Money Moves:**
+- Self-host for enterprises wanting private prompt libraries
+- Curate and sell premium prompt packs by industry
+- Offer "prompt engineering" training using the platform
+- Build prompt management SaaS on top of the codebase
+
+📈 **Success:** Premium prompt packs selling for $29-199 on Gumroad
 
 ---
 

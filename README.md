@@ -1,9 +1,11 @@
 <div align="center">
-  <img src="assets/logo.png" width="200" alt="AI Income Playbook" />
+  <img src="assets/logo.svg" width="200" alt="AI Income Playbook" />
   
   # 💰 AI Income Playbook
   
-  **The definitive guide to making money with open-source AI.**
+  **The definitive guide to making money with open-source AI tools and projects.**
+  
+  <!-- Keywords for GitHub SEO: make money with ai, ai side hustle, passive income ai, chatgpt money, stable diffusion income, llm business, ai automation agency, ai freelance -->
   
   *Not just a list. A playbook with real strategies, proven income streams, and actionable guides.*
 

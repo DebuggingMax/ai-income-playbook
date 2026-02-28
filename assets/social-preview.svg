@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#667eea"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect x="0" y="620" width="1280" height="20" fill="url(#accent)"/>
+  <text x="640" y="200" font-family="Arial, sans-serif" font-size="90" font-weight="bold" fill="white" text-anchor="middle">💰 AI Income Playbook</text>
+  <text x="640" y="300" font-family="Arial, sans-serif" font-size="36" fill="#a0a0a0" text-anchor="middle">The definitive guide to making money with open-source AI</text>
+  <text x="640" y="420" font-family="Arial, sans-serif" font-size="28" fill="#667eea" text-anchor="middle">100+ Tools • Income Streams • Success Stories • Actionable Guides</text>
+  <text x="640" y="540" font-family="Arial, sans-serif" font-size="24" fill="#666" text-anchor="middle">github.com/DebuggingMax/ai-income-playbook</text>
+</svg>

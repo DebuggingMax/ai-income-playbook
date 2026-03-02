@@ -108,7 +108,7 @@ Teach what you know.
 <tr>
 <td width="50%">
 
-#### [ComfyUI](https://github.com/comfyanonymous/ComfyUI) ⭐ 89.8k
+#### [ComfyUI](https://github.com/comfyanonymous/ComfyUI) ⭐ 104.6k
 **Modular Stable Diffusion GUI**
 
 💰 **Money Moves:**
@@ -122,7 +122,7 @@ Teach what you know.
 </td>
 <td width="50%">
 
-#### [Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ⭐ 157k
+#### [Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ⭐ 161.4k
 **The OG image generation interface**
 
 💰 **Money Moves:**
@@ -138,7 +138,7 @@ Teach what you know.
 <tr>
 <td>
 
-#### [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) ⭐ 44k
+#### [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) ⭐ 49.8k
 **One-click short video generation**
 
 💰 **Money Moves:**
@@ -152,7 +152,7 @@ Teach what you know.
 </td>
 <td>
 
-#### [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) ⭐ 73.6k
+#### [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) ⭐ 79.7k
 **Real-time face swap & deepfakes**
 
 💰 **Money Moves:**
@@ -173,7 +173,7 @@ Teach what you know.
 <tr>
 <td width="50%">
 
-#### [Ollama](https://github.com/ollama/ollama) ⭐ 153k
+#### [Ollama](https://github.com/ollama/ollama) ⭐ 163.8k
 **Run LLMs locally**
 
 💰 **Money Moves:**
@@ -187,7 +187,7 @@ Teach what you know.
 </td>
 <td width="50%">
 
-#### [LangChain](https://github.com/langchain-ai/langchain) ⭐ 116k
+#### [LangChain](https://github.com/langchain-ai/langchain) ⭐ 127.9k
 **LLM application framework**
 
 💰 **Money Moves:**
@@ -203,7 +203,7 @@ Teach what you know.
 <tr>
 <td>
 
-#### [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) ⭐ 178.8k
+#### [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) ⭐ 182.1k
 **Autonomous AI agents**
 
 💰 **Money Moves:**
@@ -217,7 +217,7 @@ Teach what you know.
 </td>
 <td>
 
-#### [CrewAI](https://github.com/crewAIInc/crewAI) ⭐ 38.7k
+#### [CrewAI](https://github.com/crewAIInc/crewAI) ⭐ 44.9k
 **Multi-agent orchestration**
 
 💰 **Money Moves:**
@@ -233,7 +233,7 @@ Teach what you know.
 <tr>
 <td>
 
-#### [Langflow](https://github.com/langflow-ai/langflow) ⭐ 145k
+#### [Langflow](https://github.com/langflow-ai/langflow) ⭐ 145.2k
 **Visual AI workflow builder**
 
 💰 **Money Moves:**
@@ -247,7 +247,7 @@ Teach what you know.
 </td>
 <td>
 
-#### [gemini-cli](https://github.com/google-gemini/gemini-cli) ⭐ 96k
+#### [gemini-cli](https://github.com/google-gemini/gemini-cli) ⭐ 96.2k
 **Google's Gemini in your terminal**
 
 💰 **Money Moves:**
@@ -268,7 +268,7 @@ Teach what you know.
 <tr>
 <td width="50%">
 
-#### [Bark](https://github.com/suno-ai/bark) ⭐ 38.5k
+#### [Bark](https://github.com/suno-ai/bark) ⭐ 39k
 **Text-to-audio generation**
 
 💰 **Money Moves:**
@@ -282,7 +282,7 @@ Teach what you know.
 </td>
 <td width="50%">
 
-#### [ChatTTS](https://github.com/2noise/ChatTTS) ⭐ 37.9k
+#### [ChatTTS](https://github.com/2noise/ChatTTS) ⭐ 38.8k
 **Conversational TTS**
 
 💰 **Money Moves:**
@@ -303,7 +303,7 @@ Teach what you know.
 <tr>
 <td width="50%">
 
-#### [RAGFlow](https://github.com/infiniflow/ragflow) ⭐ 65.4k
+#### [RAGFlow](https://github.com/infiniflow/ragflow) ⭐ 74k
 **RAG + Agent orchestration**
 
 💰 **Money Moves:**
@@ -317,7 +317,7 @@ Teach what you know.
 </td>
 <td width="50%">
 
-#### [Dify](https://github.com/langgenius/dify) ⭐ 115.6k
+#### [Dify](https://github.com/langgenius/dify) ⭐ 130.8k
 **LLMOps platform**
 
 💰 **Money Moves:**
@@ -338,7 +338,7 @@ Teach what you know.
 <tr>
 <td width="50%">
 
-#### [n8n](https://github.com/n8n-io/n8n) ⭐ 143.7k
+#### [n8n](https://github.com/n8n-io/n8n) ⭐ 177.1k
 **Workflow automation with AI**
 
 💰 **Money Moves:**
@@ -352,7 +352,7 @@ Teach what you know.
 </td>
 <td width="50%">
 
-#### [Flowise](https://github.com/FlowiseAI/Flowise) ⭐ 44.1k
+#### [Flowise](https://github.com/FlowiseAI/Flowise) ⭐ 49.5k
 **Drag-drop LLM flow builder**
 
 💰 **Money Moves:**
@@ -362,6 +362,101 @@ Teach what you know.
 - Template sales
 
 📈 **Success:** Chatbot agencies using Flowise for rapid delivery
+
+</td>
+</tr>
+</table>
+
+### 🔥 Hot Right Now (July 2025)
+
+<table>
+<tr>
+<td width="50%">
+
+#### [Open WebUI](https://github.com/open-webui/open-webui) ⭐ 125.4k
+**User-friendly AI interface for Ollama/OpenAI**
+
+💰 **Money Moves:**
+- White-label AI chat apps for businesses
+- Managed hosting with custom branding
+- "ChatGPT for your company" packages
+- Integration & customization services
+
+📈 **Success:** Agencies deploying branded AI chat interfaces at $5-15k/client
+
+</td>
+<td width="50%">
+
+#### [Browser-Use](https://github.com/browser-use/browser-use) ⭐ 79.3k
+**AI agents that can browse the web**
+
+💰 **Money Moves:**
+- Web automation services (scraping, testing, form filling)
+- AI research assistants for enterprises
+- E-commerce monitoring tools
+- Build "AI employee" that browses like a human
+
+📈 **Success:** Web automation agencies landing $10-50k enterprise contracts
+
+</td>
+</tr>
+<tr>
+<td>
+
+#### [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) ⭐ 98.9k
+**Curated collection of production LLM apps**
+
+💰 **Money Moves:**
+- Study patterns → build similar apps for clients
+- Use as portfolio inspiration
+- Fork & customize for specific industries
+- Create "LLM app templates" productized service
+
+📈 **Success:** Learn from 100+ real apps, spot market gaps
+
+</td>
+<td>
+
+#### [System Prompts Collection](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) ⭐ 127k
+**Leaked prompts from Cursor, Claude, v0, etc.**
+
+💰 **Money Moves:**
+- Study how the pros engineer prompts
+- Reverse-engineer successful AI products
+- Create "AI Prompts Masterclass" course
+- Consulting: "We know how the top AI tools work"
+
+📈 **Success:** Prompt engineers charging $100-300/hr
+
+</td>
+</tr>
+<tr>
+<td>
+
+#### [LobeHub](https://github.com/lobehub/lobehub) ⭐ 72.9k
+**Multi-agent workspace & collaboration**
+
+💰 **Money Moves:**
+- Deploy "AI team" solutions for businesses
+- Build industry-specific agent ecosystems
+- Managed LobeHub hosting
+- Custom agent development
+
+📈 **Success:** "AI workforce" packages selling at $5-20k/mo
+
+</td>
+<td>
+
+#### [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) ⭐ 71k
+**The definitive prompt engineering resource**
+
+💰 **Money Moves:**
+- Use as curriculum for paid workshops
+- Offer "Prompt Engineering Certification" training
+- Build courses around the content
+- Corporate training packages
+
+📈 **Success:** Prompt engineering workshops at $500-2k per seat
 
 </td>
 </tr>
@@ -413,6 +508,10 @@ AI headshot generator. From idea to 7 figures.
 > *"Built a faceless YouTube channel with AI. $2.3k/mo in AdSense after 6 months."* — u/AIContentCreator
 
 > *"Offering 'AI automation' to local businesses. Closed $15k in contracts this month."* — Community member
+
+> *"Launched an n8n automation agency in March. Hit $8k MRR by June just doing AI chatbot setups for dentists and lawyers."* — @AutomateAlex on X
+
+> *"Used Browser-Use to build a competitor monitoring tool. Sold it as a SaaS for $2k/mo to 12 e-commerce clients."* — r/SideProject member
 
 **[Share your story →](https://github.com/DebuggingMax/ai-income-playbook/discussions/categories/success-stories)**
 

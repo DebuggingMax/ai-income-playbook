@@ -19,10 +19,10 @@
 
 | Tool | Stars | Money Move |
 |------|-------|------------|
-| [ComfyUI](https://github.com/comfyanonymous/ComfyUI) | 89.8k | Sell workflows, setup services, SaaS |
-| [Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | 157k | Print-on-demand, stock images, commissions |
-| [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 44k | Faceless YouTube, video agency |
-| [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | 73.6k | Virtual try-on, personalized videos |
+| [ComfyUI](https://github.com/comfyanonymous/ComfyUI) | 104.6k | Sell workflows, setup services, SaaS |
+| [Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | 161.4k | Print-on-demand, stock images, commissions |
+| [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 49.8k | Faceless YouTube, video agency |
+| [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | 79.7k | Virtual try-on, personalized videos |
 | [Upscayl](https://github.com/upscayl/upscayl) | 40k | Image enhancement service |
 | [Fooocus](https://github.com/lllyasviel/Fooocus) | 42k | Simplified SD, beginner-friendly service |
 | [InvokeAI](https://github.com/invoke-ai/InvokeAI) | 24k | Professional workflows, enterprise |
@@ -31,12 +31,12 @@
 
 | Tool | Stars | Money Move |
 |------|-------|------------|
-| [Ollama](https://github.com/ollama/ollama) | 153k | Private LLM hosting, enterprise |
-| [LangChain](https://github.com/langchain-ai/langchain) | 128k | Agent development, consulting |
-| [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 182k | Automation agency |
-| [Langflow](https://github.com/langflow-ai/langflow) | 145k | Visual AI builder, no-code agency |
-| [gemini-cli](https://github.com/google-gemini/gemini-cli) | 96k | Free automation, scripting services |
-| [CrewAI](https://github.com/crewAIInc/crewAI) | 38.7k | Multi-agent solutions |
+| [Ollama](https://github.com/ollama/ollama) | 163.8k | Private LLM hosting, enterprise |
+| [LangChain](https://github.com/langchain-ai/langchain) | 127.9k | Agent development, consulting |
+| [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 182.1k | Automation agency |
+| [Langflow](https://github.com/langflow-ai/langflow) | 145.2k | Visual AI builder, no-code agency |
+| [gemini-cli](https://github.com/google-gemini/gemini-cli) | 96.2k | Free automation, scripting services |
+| [CrewAI](https://github.com/crewAIInc/crewAI) | 44.9k | Multi-agent solutions |
 | [MetaGPT](https://github.com/FoundationAgents/MetaGPT) | 58.8k | Software development automation |
 | [OpenHands](https://github.com/All-Hands-AI/OpenHands) | 63.9k | AI-powered development |
 | [gpt-engineer](https://github.com/AntonOsika/gpt-engineer) | 54.9k | Code generation service |
@@ -59,8 +59,8 @@
 
 | Tool | Stars | Money Move |
 |------|-------|------------|
-| [RAGFlow](https://github.com/infiniflow/ragflow) | 65.4k | Document Q&A solutions |
-| [Dify](https://github.com/langgenius/dify) | 115.6k | LLMOps platform, managed hosting |
+| [RAGFlow](https://github.com/infiniflow/ragflow) | 74k | Document Q&A solutions |
+| [Dify](https://github.com/langgenius/dify) | 130.8k | LLMOps platform, managed hosting |
 | [LlamaIndex](https://github.com/run-llama/llama_index) | 44.5k | RAG implementation |
 | [Milvus](https://github.com/milvus-io/milvus) | 37.7k | Vector DB hosting |
 | [Docling](https://github.com/docling-project/docling) | 40.1k | Document processing |
@@ -71,8 +71,8 @@
 
 | Tool | Stars | Money Move |
 |------|-------|------------|
-| [n8n](https://github.com/n8n-io/n8n) | 143.7k | Automation agency |
-| [Flowise](https://github.com/FlowiseAI/Flowise) | 44.1k | Chatbot development |
+| [n8n](https://github.com/n8n-io/n8n) | 177.1k | Automation agency |
+| [Flowise](https://github.com/FlowiseAI/Flowise) | 49.5k | Chatbot development |
 | [Activepieces](https://github.com/activepieces/activepieces) | 12k | White-label automation |
 | [Windmill](https://github.com/windmill-labs/windmill) | 12k | Developer automation |
 | [Huginn](https://github.com/huginn/huginn) | 44k | Self-hosted automation |
@@ -93,14 +93,14 @@
 | Tool | Stars | Money Move |
 |------|-------|------------|
 | [Firecrawl](https://github.com/firecrawl/firecrawl) | 60.7k | Web data API |
-| [Browser-Use](https://github.com/browser-use/browser-use) | 70.7k | Browser automation |
+| [Browser-Use](https://github.com/browser-use/browser-use) | 79.3k | Browser automation |
 | [Crawlee](https://github.com/apify/crawlee) | 16k | Scraping service |
 
 ## 💬 Chat & Interfaces
 
 | Tool | Stars | Money Move |
 |------|-------|------------|
-| [Open WebUI](https://github.com/open-webui/open-webui) | 125k | White-label chat |
+| [Open WebUI](https://github.com/open-webui/open-webui) | 125.4k | White-label chat |
 | [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | 87k | Cross-platform AI app, white-label |
 | [Lobe Chat](https://github.com/lobehub/lobe-chat) | 66.1k | Chat SaaS |
 | [Jan](https://github.com/menloresearch/jan) | 38.1k | Local AI apps |
@@ -115,11 +115,13 @@
 
 | Tool | Stars | Why It's Hot |
 |------|-------|--------------|
-| [Langflow](https://github.com/langflow-ai/langflow) | 145k 🔥 | Visual AI workflow builder exploding - Flowise competitor on steroids |
-| [gemini-cli](https://github.com/google-gemini/gemini-cli) | 96k 🔥 | Google's FREE Gemini in terminal - massive adoption |
-| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 82k 🔥 | MCP protocol is THE hot standard - everyone integrating |
-| [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | 87k 🚀 | Cross-platform AI chat - perfect white-label base |
-| [prompts.chat](https://github.com/f/prompts.chat) | 149k 🚀 | Prompt community rebranded - self-hostable for orgs |
+| [n8n](https://github.com/n8n-io/n8n) | 177k 🔥 | Workflow automation king - jumped 33k stars in months |
+| [Browser-Use](https://github.com/browser-use/browser-use) | 79k 🔥 | AI that browses like humans - enterprise demand exploding |
+| [System Prompts](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 127k 🔥 | Leaked prompts from Cursor, Claude, v0 - gold for prompt engineers |
+| [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 99k 🔥 | 100+ production LLM apps to learn from |
+| [LobeHub](https://github.com/lobehub/lobehub) | 73k 🚀 | Multi-agent workspace - the future of AI teams |
+| [Langflow](https://github.com/langflow-ai/langflow) | 145k 🚀 | Visual AI workflow builder - Flowise on steroids |
+| [Open WebUI](https://github.com/open-webui/open-webui) | 125k 🚀 | The ChatGPT alternative everyone's self-hosting |
 
 ### 💰 New Tool Spotlights
 
@@ -185,6 +187,58 @@
 - Build prompt management SaaS on top of the codebase
 
 📈 **Success:** Premium prompt packs selling for $29-199 on Gumroad
+
+---
+
+#### [Browser-Use](https://github.com/browser-use/browser-use) ⭐ 79.3k
+**AI agents that can browse the web like humans**
+
+💰 **Money Moves:**
+- Web automation services (scraping, testing, form filling)
+- "AI research assistant" for enterprises
+- E-commerce competitor monitoring tools
+- Build "AI employees" that browse, research, and report
+
+📈 **Success:** Web automation agencies landing $10-50k enterprise contracts
+
+---
+
+#### [System Prompts Collection](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) ⭐ 127k
+**Leaked system prompts from Cursor, Claude, v0, Windsurf, etc.**
+
+💰 **Money Moves:**
+- Study how top AI tools engineer their prompts
+- Reverse-engineer successful products
+- Create "AI Prompts Masterclass" using real examples
+- Consulting: "We know exactly how the top AI tools work"
+
+📈 **Success:** Prompt engineers using these insights to charge $100-300/hr
+
+---
+
+#### [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) ⭐ 98.9k
+**Collection of 100+ production-ready LLM apps**
+
+💰 **Money Moves:**
+- Study patterns → replicate for specific industries
+- Use as inspiration for your own SaaS
+- Fork and customize for client projects
+- Identify market gaps from what's missing
+
+📈 **Success:** Perfect research resource before building anything
+
+---
+
+#### [LobeHub](https://github.com/lobehub/lobehub) ⭐ 72.9k
+**Multi-agent workspace for building AI teams**
+
+💰 **Money Moves:**
+- Deploy "AI team" solutions for businesses
+- Build vertical-specific agent ecosystems
+- Managed LobeHub hosting packages
+- Custom agent development & training
+
+📈 **Success:** "AI workforce" subscriptions at $5-20k/month
 
 ---
 
